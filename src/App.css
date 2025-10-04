@@ -1,0 +1,13 @@
+/* Custom Scrollbar Styles */
+::-webkit-scrollbar {
+  width: 2px; /* Set the width of the scrollbar */
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #f5f8ff; /* Dark gray for the thumb */
+  border-radius: 10px; /* Rounded edges for the thumb */
+}
+
+/* ::-webkit-scrollbar-track {
+  background-color: #e5e7eb;
+}  */
